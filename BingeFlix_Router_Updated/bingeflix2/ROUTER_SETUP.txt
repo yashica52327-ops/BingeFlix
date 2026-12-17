@@ -1,0 +1,19 @@
+BingeFlix - React Router update
+
+React Router has been added to the project dependencies.
+
+Routes:
+  /           Home
+  /discover   Discover
+  /watchlist  Watchlist
+  /profile    Profile
+  /settings   Settings
+  /title/:id  Movie or show details
+
+To run on Windows:
+1. Open a terminal in the folder containing package.json.
+2. Run: npm install
+3. Run: npm run dev
+4. Open the local URL printed by Vite.
+
+Use `npm install` (not `npm ci`) for the first install after this update so npm can refresh the lockfile for the new dependency.
